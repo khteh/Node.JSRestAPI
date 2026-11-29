@@ -4,3 +4,5 @@ npm-debug.log
 # config/local-production.json from a ConfigMap, and secrets as environment variables.
 config/local.*
 config/local-*
+node_modules
+src/*/node_modules
