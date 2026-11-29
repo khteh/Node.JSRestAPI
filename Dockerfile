@@ -18,7 +18,7 @@ FROM node:26
 LABEL org.opencontainers.image.authors="Kok How, Teh <funcoolgeeek@gmail.com>"
 WORKDIR /app
 # node_modules, src/<workspace>/node_modules and the package.json files they resolve through.
-COPY --from=dependencies /app ./
+ADD --from=dependencies /app ./
 # The workspace bundles: webapi.core, infrastructure and webapi resolve to src/<workspace>/build/index.js.
 ADD src/webapi.core/build src/webapi.core/build
 ADD src/infrastructure/build src/infrastructure/build
