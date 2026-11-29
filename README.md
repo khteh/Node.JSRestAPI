@@ -275,12 +275,16 @@ Messages are plain objects. When calling the service, build requests with the ge
   - Use gRPC port number 4434
   - Add the TLS cert Passphrase
 
-- File > New > gRPC
-  - In Service Definition, import `school.proto`
-  - In Settings, turn off "Enable server certificate verification".
-  - Use gRPC port number 4434 in the address bar.
-  - Select the method to use in the drop-down box.
-  - Add the payload in the Message tab
+- Service Definition:
+
+1. Use server reflection
+2. File > New > gRPC
+
+- In Service Definition, import `school.proto`
+- In Settings, turn off "Enable server certificate verification".
+- Use gRPC port number 4434 in the address bar.
+- Select the method to use in the drop-down box.
+- Add the payload in the Message tab
 
 ## grpcurl
 
