@@ -352,3 +352,23 @@ $ npm run ts_test
 - Change the `serverUrl` and `token` in `analyse.js`
 - `node analyse.js`
 - Go to the dashboard localhost:9000 to view the scan results.
+
+# Upgrade Dependencies:
+
+## NPM
+
+- To the newest version your package.json ranges allow:
+  ```
+  npm update --workspaces --include-workspace-root
+  ```
+- To the latest versions:
+  ```
+  npx npm-check-updates -u --workspaces --root
+  ```
+- `npx npm-check-updates` without `-u`: only lists what would change, like `npm outdated` but for latest versions.
+- `--target minor (or patch)`: stays within the current major versions, so nothing breaking.
+- `-i`: interactive, so you pick which upgrades to apply.
+
+## PNPM
+
+- `pnpm up --latest -r` upgrades every workspace to the latest versions.
