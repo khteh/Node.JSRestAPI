@@ -359,20 +359,15 @@ $ npm run ts_test
 
 # Upgrade Dependencies:
 
-## NPM
-
-- To the newest version your package.json ranges allow:
+- To the latest versions (including major versions, which can break things), then install them and update `package-lock.json`:
   ```
   npm update --workspaces --include-workspace-root
   ```
 - To the latest versions:
   ```
-  npx npm-check-updates -u --workspaces --root
+  npx npm-check-updates -u --workspaces --root   # 1. rewrite the versions in every package.json
+  npm install                                    # 2. install them and update package-lock.json
   ```
 - `npx npm-check-updates` without `-u`: only lists what would change, like `npm outdated` but for latest versions.
 - `--target minor (or patch)`: stays within the current major versions, so nothing breaking.
 - `-i`: interactive, so you pick which upgrades to apply.
-
-## PNPM
-
-- `pnpm up --latest -r` upgrades every workspace to the latest versions.
